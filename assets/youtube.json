@@ -4,7 +4,7 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-03T07:42:51+00:00",
+  "updated": "2026-12-04T08:00:20+00:00",
   "count": 8,
   "videos": [
     {
@@ -31,8 +31,8 @@
       "url": "https://www.youtube.com/watch?v=R8fsD-xkjlE",
       "shortUrl": "https://www.youtube.com/shorts/R8fsD-xkjlE",
       "thumbnail": "https://i3.ytimg.com/vi/R8fsD-xkjlE/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
+      "duration": 3903,
+      "durationLabel": "65:03",
       "isShort": false,
       "category": "ai",
       "tags": []
@@ -46,7 +46,7 @@
       "url": "https://www.youtube.com/watch?v=V53fsZj4AR4",
       "shortUrl": "https://www.youtube.com/shorts/V53fsZj4AR4",
       "thumbnail": "https://i3.ytimg.com/vi/V53fsZj4AR4/hqdefault.jpg",
-      "duration": null,
+      "duration": 0,
       "durationLabel": "",
       "isShort": false,
       "category": "ai",
@@ -114,8 +114,8 @@
       "url": "https://www.youtube.com/watch?v=mlO8pzuV0Jc",
       "shortUrl": "https://www.youtube.com/shorts/mlO8pzuV0Jc",
       "thumbnail": "https://i2.ytimg.com/vi/mlO8pzuV0Jc/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
+      "duration": 60,
+      "durationLabel": "1:00",
       "isShort": true,
       "category": "security",
       "tags": [
