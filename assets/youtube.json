@@ -4,7 +4,7 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-06T07:45:25+00:00",
+  "updated": "2026-12-06T20:40:11+00:00",
   "count": 8,
   "videos": [
     {
@@ -39,14 +39,14 @@
     },
     {
       "id": "V53fsZj4AR4",
-      "title": "Doing Maths until I develop my AI model from scratch. Part-1 Advance Maths.",
+      "title": "Coding nanoGPT From Scratch by Hand | PyTorch & Transformers (Day 1)",
       "description": "// uploaded 2026-12-01",
       "published": "2026-12-01T17:33:31+00:00",
       "publishedLabel": "2026-12-01",
       "url": "https://www.youtube.com/watch?v=V53fsZj4AR4",
       "shortUrl": "https://www.youtube.com/shorts/V53fsZj4AR4",
       "thumbnail": "https://i3.ytimg.com/vi/V53fsZj4AR4/hqdefault.jpg",
-      "duration": 0,
+      "duration": null,
       "durationLabel": "",
       "isShort": false,
       "category": "ai",
