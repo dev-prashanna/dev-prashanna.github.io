@@ -4,9 +4,39 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-08T02:14:10+00:00",
-  "count": 9,
+  "updated": "2026-12-08T18:42:01+00:00",
+  "count": 11,
   "videos": [
+    {
+      "id": "Zw8rUNvT6YU",
+      "title": "Building nanoGPT from Scratch: Full Architecture Breakdown (Day 4)",
+      "description": "// uploaded 2026-12-08",
+      "published": "2026-12-08T15:03:08+00:00",
+      "publishedLabel": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=Zw8rUNvT6YU",
+      "shortUrl": "https://www.youtube.com/shorts/Zw8rUNvT6YU",
+      "thumbnail": "https://i3.ytimg.com/vi/Zw8rUNvT6YU/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "K2gtsgT-9Cs",
+      "title": "Learning Linear Algebra for nanoGPT (Day 3)",
+      "description": "// uploaded 2026-12-08",
+      "published": "2026-12-08T14:36:58+00:00",
+      "publishedLabel": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=K2gtsgT-9Cs",
+      "shortUrl": "https://www.youtube.com/shorts/K2gtsgT-9Cs",
+      "thumbnail": "https://i4.ytimg.com/vi/K2gtsgT-9Cs/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "QgCQIwu4pb0",
       "title": "Learning Linear Algebra for nanoGPT | DAY 2",
