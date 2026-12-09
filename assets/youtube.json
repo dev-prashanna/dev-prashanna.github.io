@@ -4,9 +4,24 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-08T18:42:01+00:00",
-  "count": 11,
+  "updated": "2026-12-09T11:38:04+00:00",
+  "count": 12,
   "videos": [
+    {
+      "id": "E6JosBZ4vGg",
+      "title": "coding pytorch challenge for 12 hrs straight.",
+      "description": "// uploaded 2026-12-09",
+      "published": "2026-12-09T11:36:31+00:00",
+      "publishedLabel": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=E6JosBZ4vGg",
+      "shortUrl": "https://www.youtube.com/shorts/E6JosBZ4vGg",
+      "thumbnail": "https://i2.ytimg.com/vi/E6JosBZ4vGg/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "Zw8rUNvT6YU",
       "title": "Building nanoGPT from Scratch: Full Architecture Breakdown (Day 4)",
@@ -140,8 +155,8 @@
       "url": "https://www.youtube.com/watch?v=OgKXtvlbQ6I",
       "shortUrl": "https://www.youtube.com/shorts/OgKXtvlbQ6I",
       "thumbnail": "https://i4.ytimg.com/vi/OgKXtvlbQ6I/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
+      "duration": 110,
+      "durationLabel": "1:50",
       "isShort": true,
       "category": "ai",
       "tags": [
@@ -159,8 +174,8 @@
       "url": "https://www.youtube.com/watch?v=mlO8pzuV0Jc",
       "shortUrl": "https://www.youtube.com/shorts/mlO8pzuV0Jc",
       "thumbnail": "https://i2.ytimg.com/vi/mlO8pzuV0Jc/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
+      "duration": 60,
+      "durationLabel": "1:00",
       "isShort": true,
       "category": "security",
       "tags": [
