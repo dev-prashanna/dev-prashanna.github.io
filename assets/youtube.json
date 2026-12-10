@@ -4,9 +4,24 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-10T03:16:44+00:00",
-  "count": 12,
+  "updated": "2026-12-10T23:00:15+00:00",
+  "count": 13,
   "videos": [
+    {
+      "id": "mZB7UYweB2o",
+      "title": "Learning Pytorch for NanoGPT",
+      "description": "// uploaded 2026-12-10",
+      "published": "2026-12-10T21:13:23+00:00",
+      "publishedLabel": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=mZB7UYweB2o",
+      "shortUrl": "https://www.youtube.com/shorts/mZB7UYweB2o",
+      "thumbnail": "https://i2.ytimg.com/vi/mZB7UYweB2o/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "E6JosBZ4vGg",
       "title": "Learning Pytorch to code NanoGPT | Day 5",
@@ -76,7 +91,7 @@
       "url": "https://www.youtube.com/watch?v=6d6arOqPJyM",
       "shortUrl": "https://www.youtube.com/shorts/6d6arOqPJyM",
       "thumbnail": "https://i3.ytimg.com/vi/6d6arOqPJyM/hqdefault.jpg",
-      "duration": 0,
+      "duration": null,
       "durationLabel": "",
       "isShort": false,
       "category": "ai",
@@ -174,8 +189,8 @@
       "url": "https://www.youtube.com/watch?v=mlO8pzuV0Jc",
       "shortUrl": "https://www.youtube.com/shorts/mlO8pzuV0Jc",
       "thumbnail": "https://i2.ytimg.com/vi/mlO8pzuV0Jc/hqdefault.jpg",
-      "duration": 60,
-      "durationLabel": "1:00",
+      "duration": null,
+      "durationLabel": "",
       "isShort": true,
       "category": "security",
       "tags": [
