@@ -4,14 +4,14 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-09T11:38:04+00:00",
+  "updated": "2026-12-10T03:16:44+00:00",
   "count": 12,
   "videos": [
     {
       "id": "E6JosBZ4vGg",
-      "title": "coding pytorch challenge for 12 hrs straight.",
+      "title": "Learning Pytorch to code NanoGPT | Day 5",
       "description": "// uploaded 2026-12-09",
-      "published": "2026-12-09T11:36:31+00:00",
+      "published": "2026-12-09T18:26:59+00:00",
       "publishedLabel": "2026-12-09",
       "url": "https://www.youtube.com/watch?v=E6JosBZ4vGg",
       "shortUrl": "https://www.youtube.com/shorts/E6JosBZ4vGg",
@@ -155,8 +155,8 @@
       "url": "https://www.youtube.com/watch?v=OgKXtvlbQ6I",
       "shortUrl": "https://www.youtube.com/shorts/OgKXtvlbQ6I",
       "thumbnail": "https://i4.ytimg.com/vi/OgKXtvlbQ6I/hqdefault.jpg",
-      "duration": 110,
-      "durationLabel": "1:50",
+      "duration": null,
+      "durationLabel": "",
       "isShort": true,
       "category": "ai",
       "tags": [
