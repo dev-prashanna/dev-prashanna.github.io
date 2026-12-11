@@ -4,9 +4,58 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-10T23:00:15+00:00",
-  "count": 13,
+  "updated": "2026-12-11T15:19:41+00:00",
+  "count": 15,
   "videos": [
+    {
+      "id": "lwvADHmobeM",
+      "title": "Learning Pytorch for building AI models from Scratch| Day 7",
+      "description": "// uploaded 2026-12-11",
+      "published": "2026-12-11T13:42:34+00:00",
+      "publishedLabel": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=lwvADHmobeM",
+      "shortUrl": "https://www.youtube.com/shorts/lwvADHmobeM",
+      "thumbnail": "https://i1.ytimg.com/vi/lwvADHmobeM/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "5tWB6B0iu90",
+      "title": "Ai is not just website people.",
+      "description": "// uploaded 2026-12-11",
+      "published": "2026-12-11T13:29:47+00:00",
+      "publishedLabel": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=5tWB6B0iu90",
+      "shortUrl": "https://www.youtube.com/shorts/5tWB6B0iu90",
+      "thumbnail": "https://i2.ytimg.com/vi/5tWB6B0iu90/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": true,
+      "category": "ai",
+      "tags": [
+        "Machinelearning",
+        "Coding",
+        "Deeplearning"
+      ]
+    },
+    {
+      "id": "wI1wvm5Ruzc",
+      "title": "Learning Pytorch to Make my Own Models| Day 7",
+      "description": "// uploaded 2026-12-11",
+      "published": "2026-12-11T05:11:50+00:00",
+      "publishedLabel": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=wI1wvm5Ruzc",
+      "shortUrl": "https://www.youtube.com/shorts/wI1wvm5Ruzc",
+      "thumbnail": "https://i4.ytimg.com/vi/wI1wvm5Ruzc/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "mZB7UYweB2o",
       "title": "Learning Pytorch for NanoGPT",
@@ -91,7 +140,7 @@
       "url": "https://www.youtube.com/watch?v=6d6arOqPJyM",
       "shortUrl": "https://www.youtube.com/shorts/6d6arOqPJyM",
       "thumbnail": "https://i3.ytimg.com/vi/6d6arOqPJyM/hqdefault.jpg",
-      "duration": null,
+      "duration": 0,
       "durationLabel": "",
       "isShort": false,
       "category": "ai",
@@ -170,8 +219,8 @@
       "url": "https://www.youtube.com/watch?v=OgKXtvlbQ6I",
       "shortUrl": "https://www.youtube.com/shorts/OgKXtvlbQ6I",
       "thumbnail": "https://i4.ytimg.com/vi/OgKXtvlbQ6I/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
+      "duration": 110,
+      "durationLabel": "1:50",
       "isShort": true,
       "category": "ai",
       "tags": [
@@ -196,25 +245,6 @@
       "tags": [
         "Network Security",
         "Vulnerabilities"
-      ]
-    },
-    {
-      "id": "VjLoIRxK3KU",
-      "title": "NATERIDA – A Smart Bot Built to Solve Real-World Problems",
-      "description": "NATERIDA -- a smart robot built to solve real-world problems on its own.",
-      "published": "2025-07-25T08:48:07+00:00",
-      "publishedLabel": "2025-07-25",
-      "url": "https://www.youtube.com/watch?v=VjLoIRxK3KU",
-      "shortUrl": "https://www.youtube.com/shorts/VjLoIRxK3KU",
-      "thumbnail": "https://i3.ytimg.com/vi/VjLoIRxK3KU/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
-      "isShort": false,
-      "category": "robotics",
-      "tags": [
-        "Robotics",
-        "Autonomy",
-        "IoT"
       ]
     }
   ]
