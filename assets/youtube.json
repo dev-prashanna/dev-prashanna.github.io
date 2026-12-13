@@ -4,8 +4,8 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-13T04:37:04+00:00",
-  "count": 15,
+  "updated": "2026-12-13T21:52:45+00:00",
+  "count": 14,
   "videos": [
     {
       "id": "lwvADHmobeM",
@@ -227,24 +227,6 @@
         "AI Agents",
         "Tokens",
         "TechTok"
-      ]
-    },
-    {
-      "id": "mlO8pzuV0Jc",
-      "title": "Network Vulnerabilities can harm your devices.",
-      "description": "Why one unpatched network hole is enough to compromise your devices.",
-      "published": "2026-07-16T11:05:31+00:00",
-      "publishedLabel": "2026-07-16",
-      "url": "https://www.youtube.com/watch?v=mlO8pzuV0Jc",
-      "shortUrl": "https://www.youtube.com/shorts/mlO8pzuV0Jc",
-      "thumbnail": "https://i2.ytimg.com/vi/mlO8pzuV0Jc/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
-      "isShort": true,
-      "category": "security",
-      "tags": [
-        "Network Security",
-        "Vulnerabilities"
       ]
     }
   ]
