@@ -4,9 +4,28 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-13T21:52:45+00:00",
-  "count": 14,
+  "updated": "2026-12-14T14:25:16+00:00",
+  "count": 15,
   "videos": [
+    {
+      "id": "1xhskYi4IQ4",
+      "title": "Meet Project Jerry 🤖, my playful pet robot in progress!",
+      "description": "// uploaded 2026-12-13",
+      "published": "2026-12-13T16:42:33+00:00",
+      "publishedLabel": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=1xhskYi4IQ4",
+      "shortUrl": "https://www.youtube.com/shorts/1xhskYi4IQ4",
+      "thumbnail": "https://i2.ytimg.com/vi/1xhskYi4IQ4/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": true,
+      "category": "robotics",
+      "tags": [
+        "Projectjerry",
+        "Robotics",
+        "Adhayan"
+      ]
+    },
     {
       "id": "lwvADHmobeM",
       "title": "Learning Pytorch for building AI models from Scratch| Day 7",
