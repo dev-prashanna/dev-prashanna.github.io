@@ -4,9 +4,43 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-14T14:25:16+00:00",
+  "updated": "2026-12-15T14:06:05+00:00",
   "count": 15,
   "videos": [
+    {
+      "id": "0OTyp3983CM",
+      "title": "Day-1| Road to ICPC",
+      "description": "// uploaded 2026-12-15",
+      "published": "2026-12-15T04:24:46+00:00",
+      "publishedLabel": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=0OTyp3983CM",
+      "shortUrl": "https://www.youtube.com/shorts/0OTyp3983CM",
+      "thumbnail": "https://i1.ytimg.com/vi/0OTyp3983CM/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "FXGwo47zyiw",
+      "title": "MCP was a game changer",
+      "description": "// uploaded 2026-12-14",
+      "published": "2026-12-14T18:01:55+00:00",
+      "publishedLabel": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=FXGwo47zyiw",
+      "shortUrl": "https://www.youtube.com/shorts/FXGwo47zyiw",
+      "thumbnail": "https://i3.ytimg.com/vi/FXGwo47zyiw/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": true,
+      "category": "ai",
+      "tags": [
+        "Deeplearning",
+        "Machinelearning",
+        "Pytorch"
+      ]
+    },
     {
       "id": "1xhskYi4IQ4",
       "title": "Meet Project Jerry 🤖, my playful pet robot in progress!",
@@ -209,44 +243,6 @@
       "isShort": false,
       "category": "ai",
       "tags": []
-    },
-    {
-      "id": "Dh8nN_bkk18",
-      "title": "Giving a Robot Eye-Sight With 0 Brain Cells | Depth Vision Part 1",
-      "description": "Depth-only robot vision -- giving a machine eye-sight without a single brain cell.",
-      "published": "2026-10-05T13:05:22+00:00",
-      "publishedLabel": "2026-10-05",
-      "url": "https://www.youtube.com/watch?v=Dh8nN_bkk18",
-      "shortUrl": "https://www.youtube.com/shorts/Dh8nN_bkk18",
-      "thumbnail": "https://i1.ytimg.com/vi/Dh8nN_bkk18/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
-      "isShort": false,
-      "category": "robotics",
-      "tags": [
-        "Depth Vision",
-        "Robotics",
-        "Stereo"
-      ]
-    },
-    {
-      "id": "OgKXtvlbQ6I",
-      "title": "How to save tokens of your AI agent",
-      "description": "Cutting AI agent token usage without killing the reasoning quality.",
-      "published": "2026-08-15T02:58:58+00:00",
-      "publishedLabel": "2026-08-15",
-      "url": "https://www.youtube.com/watch?v=OgKXtvlbQ6I",
-      "shortUrl": "https://www.youtube.com/shorts/OgKXtvlbQ6I",
-      "thumbnail": "https://i4.ytimg.com/vi/OgKXtvlbQ6I/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
-      "isShort": true,
-      "category": "ai",
-      "tags": [
-        "AI Agents",
-        "Tokens",
-        "TechTok"
-      ]
     }
   ]
 }
