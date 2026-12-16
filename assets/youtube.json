@@ -4,9 +4,24 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-16T08:40:51+00:00",
+  "updated": "2026-12-16T21:11:39+00:00",
   "count": 15,
   "videos": [
+    {
+      "id": "S6sL9nkrFB4",
+      "title": "Programming JERRY| Project Jerry",
+      "description": "// uploaded 2026-12-16",
+      "published": "2026-12-16T18:34:50+00:00",
+      "publishedLabel": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=S6sL9nkrFB4",
+      "shortUrl": "https://www.youtube.com/shorts/S6sL9nkrFB4",
+      "thumbnail": "https://i4.ytimg.com/vi/S6sL9nkrFB4/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "0OTyp3983CM",
       "title": "Day-1| Road to ICPC",
@@ -223,21 +238,6 @@
       "url": "https://www.youtube.com/watch?v=R8fsD-xkjlE",
       "shortUrl": "https://www.youtube.com/shorts/R8fsD-xkjlE",
       "thumbnail": "https://i3.ytimg.com/vi/R8fsD-xkjlE/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
-      "isShort": false,
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "6Q5TY63ivlM",
-      "title": "Day 7 of making JERRY",
-      "description": "// uploaded 2026-10-10",
-      "published": "2026-10-10T17:48:09+00:00",
-      "publishedLabel": "2026-10-10",
-      "url": "https://www.youtube.com/watch?v=6Q5TY63ivlM",
-      "shortUrl": "https://www.youtube.com/shorts/6Q5TY63ivlM",
-      "thumbnail": "https://i3.ytimg.com/vi/6Q5TY63ivlM/hqdefault.jpg",
       "duration": null,
       "durationLabel": "",
       "isShort": false,
