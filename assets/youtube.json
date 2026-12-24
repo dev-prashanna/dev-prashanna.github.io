@@ -4,9 +4,24 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-24T14:04:01+00:00",
+  "updated": "2026-12-24T23:02:33+00:00",
   "count": 15,
   "videos": [
+    {
+      "id": "EUGx84GmfJs",
+      "title": "JERRY: A Physical Interface for Frontier AI Models.",
+      "description": "// uploaded 2026-12-24",
+      "published": "2026-12-24T15:19:16+00:00",
+      "publishedLabel": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=EUGx84GmfJs",
+      "shortUrl": "https://www.youtube.com/shorts/EUGx84GmfJs",
+      "thumbnail": "https://i2.ytimg.com/vi/EUGx84GmfJs/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "PuvCr-TfKN0",
       "title": "Coding NanoGPT| AI/ML",
@@ -224,21 +239,6 @@
       "shortUrl": "https://www.youtube.com/shorts/QgCQIwu4pb0",
       "thumbnail": "https://i2.ytimg.com/vi/QgCQIwu4pb0/hqdefault.jpg",
       "duration": null,
-      "durationLabel": "",
-      "isShort": false,
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "6d6arOqPJyM",
-      "title": "Coding nanoGPT From Scratch by Hand | PyTorch & Transformers (Day 1)",
-      "description": "// uploaded 2026-12-07",
-      "published": "2026-12-07T09:40:45+00:00",
-      "publishedLabel": "2026-12-07",
-      "url": "https://www.youtube.com/watch?v=6d6arOqPJyM",
-      "shortUrl": "https://www.youtube.com/shorts/6d6arOqPJyM",
-      "thumbnail": "https://i3.ytimg.com/vi/6d6arOqPJyM/hqdefault.jpg",
-      "duration": 0,
       "durationLabel": "",
       "isShort": false,
       "category": "ai",
