@@ -4,7 +4,7 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-24T23:02:33+00:00",
+  "updated": "2026-12-25T14:03:11+00:00",
   "count": 15,
   "videos": [
     {
@@ -91,8 +91,8 @@
       "url": "https://www.youtube.com/watch?v=FXGwo47zyiw",
       "shortUrl": "https://www.youtube.com/shorts/FXGwo47zyiw",
       "thumbnail": "https://i3.ytimg.com/vi/FXGwo47zyiw/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
+      "duration": 83,
+      "durationLabel": "1:23",
       "isShort": true,
       "category": "ai",
       "tags": [
