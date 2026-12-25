@@ -4,9 +4,24 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-25T14:03:11+00:00",
+  "updated": "2026-12-25T23:01:27+00:00",
   "count": 15,
   "videos": [
+    {
+      "id": "1oQWwnttHoQ",
+      "title": "Welcome to our Asylum. Ft Prince Kumar Mandal",
+      "description": "// uploaded 2026-12-25",
+      "published": "2026-12-25T15:50:22+00:00",
+      "publishedLabel": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=1oQWwnttHoQ",
+      "shortUrl": "https://www.youtube.com/shorts/1oQWwnttHoQ",
+      "thumbnail": "https://i2.ytimg.com/vi/1oQWwnttHoQ/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "EUGx84GmfJs",
       "title": "JERRY: A Physical Interface for Frontier AI Models.",
@@ -223,21 +238,6 @@
       "url": "https://www.youtube.com/watch?v=K2gtsgT-9Cs",
       "shortUrl": "https://www.youtube.com/shorts/K2gtsgT-9Cs",
       "thumbnail": "https://i4.ytimg.com/vi/K2gtsgT-9Cs/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
-      "isShort": false,
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "QgCQIwu4pb0",
-      "title": "Learning Linear Algebra for nanoGPT | DAY 2",
-      "description": "// uploaded 2026-12-07",
-      "published": "2026-12-07T18:29:40+00:00",
-      "publishedLabel": "2026-12-07",
-      "url": "https://www.youtube.com/watch?v=QgCQIwu4pb0",
-      "shortUrl": "https://www.youtube.com/shorts/QgCQIwu4pb0",
-      "thumbnail": "https://i2.ytimg.com/vi/QgCQIwu4pb0/hqdefault.jpg",
       "duration": null,
       "durationLabel": "",
       "isShort": false,
