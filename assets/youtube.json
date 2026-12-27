@@ -4,14 +4,29 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-27T13:33:00+00:00",
+  "updated": "2026-12-27T22:25:17+00:00",
   "count": 15,
   "videos": [
+    {
+      "id": "Zf4AwwLKvv0",
+      "title": "Designing a PCB for a Drone without Agentic AI.  Part-2",
+      "description": "// uploaded 2026-12-27",
+      "published": "2026-12-27T17:06:14+00:00",
+      "publishedLabel": "2026-12-27",
+      "url": "https://www.youtube.com/watch?v=Zf4AwwLKvv0",
+      "shortUrl": "https://www.youtube.com/shorts/Zf4AwwLKvv0",
+      "thumbnail": "https://i3.ytimg.com/vi/Zf4AwwLKvv0/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "robotics",
+      "tags": []
+    },
     {
       "id": "abm22_cH_AA",
       "title": "Welcome To our Asylum| Ft Lucifer, FT Prince Kumar Mandal",
       "description": "// uploaded 2026-12-27",
-      "published": "2026-12-27T05:31:39+00:00",
+      "published": "2026-12-27T14:16:20+00:00",
       "publishedLabel": "2026-12-27",
       "url": "https://www.youtube.com/watch?v=abm22_cH_AA",
       "shortUrl": "https://www.youtube.com/shorts/abm22_cH_AA",
@@ -20,6 +35,21 @@
       "durationLabel": "",
       "isShort": false,
       "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "aglcrHtJ_vI",
+      "title": "Designing a PCB for a Drone without Agentic AI.",
+      "description": "// uploaded 2026-12-27",
+      "published": "2026-12-27T13:48:59+00:00",
+      "publishedLabel": "2026-12-27",
+      "url": "https://www.youtube.com/watch?v=aglcrHtJ_vI",
+      "shortUrl": "https://www.youtube.com/shorts/aglcrHtJ_vI",
+      "thumbnail": "https://i2.ytimg.com/vi/aglcrHtJ_vI/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "robotics",
       "tags": []
     },
     {
@@ -213,36 +243,6 @@
         "Coding",
         "Deeplearning"
       ]
-    },
-    {
-      "id": "wI1wvm5Ruzc",
-      "title": "Learning Pytorch to Make my Own Models| Day 7",
-      "description": "// uploaded 2026-12-11",
-      "published": "2026-12-11T05:11:50+00:00",
-      "publishedLabel": "2026-12-11",
-      "url": "https://www.youtube.com/watch?v=wI1wvm5Ruzc",
-      "shortUrl": "https://www.youtube.com/shorts/wI1wvm5Ruzc",
-      "thumbnail": "https://i4.ytimg.com/vi/wI1wvm5Ruzc/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
-      "isShort": false,
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "mZB7UYweB2o",
-      "title": "Learning Pytorch for NanoGPT",
-      "description": "// uploaded 2026-12-10",
-      "published": "2026-12-10T21:13:23+00:00",
-      "publishedLabel": "2026-12-10",
-      "url": "https://www.youtube.com/watch?v=mZB7UYweB2o",
-      "shortUrl": "https://www.youtube.com/shorts/mZB7UYweB2o",
-      "thumbnail": "https://i2.ytimg.com/vi/mZB7UYweB2o/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
-      "isShort": false,
-      "category": "ai",
-      "tags": []
     }
   ]
 }
