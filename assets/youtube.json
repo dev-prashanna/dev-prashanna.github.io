@@ -4,9 +4,24 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-26T21:59:24+00:00",
+  "updated": "2026-12-27T13:33:00+00:00",
   "count": 15,
   "videos": [
+    {
+      "id": "abm22_cH_AA",
+      "title": "Welcome To our Asylum| Ft Lucifer, FT Prince Kumar Mandal",
+      "description": "// uploaded 2026-12-27",
+      "published": "2026-12-27T05:31:39+00:00",
+      "publishedLabel": "2026-12-27",
+      "url": "https://www.youtube.com/watch?v=abm22_cH_AA",
+      "shortUrl": "https://www.youtube.com/shorts/abm22_cH_AA",
+      "thumbnail": "https://i2.ytimg.com/vi/abm22_cH_AA/hqdefault.jpg",
+      "duration": null,
+      "durationLabel": "",
+      "isShort": false,
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "OQPFn2XS9n8",
       "title": "Welcome to our asylum| Ft Prince Kumar Mandal",
@@ -223,21 +238,6 @@
       "url": "https://www.youtube.com/watch?v=mZB7UYweB2o",
       "shortUrl": "https://www.youtube.com/shorts/mZB7UYweB2o",
       "thumbnail": "https://i2.ytimg.com/vi/mZB7UYweB2o/hqdefault.jpg",
-      "duration": null,
-      "durationLabel": "",
-      "isShort": false,
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "E6JosBZ4vGg",
-      "title": "Learning Pytorch to code NanoGPT | Day 5",
-      "description": "// uploaded 2026-12-09",
-      "published": "2026-12-09T18:26:59+00:00",
-      "publishedLabel": "2026-12-09",
-      "url": "https://www.youtube.com/watch?v=E6JosBZ4vGg",
-      "shortUrl": "https://www.youtube.com/shorts/E6JosBZ4vGg",
-      "thumbnail": "https://i2.ytimg.com/vi/E6JosBZ4vGg/hqdefault.jpg",
       "duration": null,
       "durationLabel": "",
       "isShort": false,
