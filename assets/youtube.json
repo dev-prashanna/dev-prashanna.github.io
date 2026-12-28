@@ -4,24 +4,9 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-28T18:51:47+00:00",
+  "updated": "2026-12-28T22:38:15+00:00",
   "count": 31,
   "videos": [
-    {
-      "id": "qnachsKxhJw",
-      "title": "Designing my own flight controller| Part-2",
-      "description": "// uploaded recently",
-      "published": "",
-      "publishedLabel": "",
-      "url": "https://www.youtube.com/watch?v=qnachsKxhJw",
-      "shortUrl": "https://www.youtube.com/shorts/qnachsKxhJw",
-      "thumbnail": "https://i.ytimg.com/vi/qnachsKxhJw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD9tmW9E_3pq7qWHJsFNpvcFPTfDA",
-      "duration": 8357,
-      "durationLabel": "139:17",
-      "isShort": false,
-      "category": "ai",
-      "tags": []
-    },
     {
       "id": "cpynbTA7-tw",
       "title": "Designing an Entire Drone PCB in One Sitting with no Agentic AI",
@@ -35,6 +20,21 @@
       "durationLabel": "702:27",
       "isShort": false,
       "category": "robotics",
+      "tags": []
+    },
+    {
+      "id": "qnachsKxhJw",
+      "title": "Designing my own flight controller| Part-2",
+      "description": "// uploaded recently",
+      "published": "",
+      "publishedLabel": "",
+      "url": "https://www.youtube.com/watch?v=qnachsKxhJw",
+      "shortUrl": "https://www.youtube.com/shorts/qnachsKxhJw",
+      "thumbnail": "https://i.ytimg.com/vi/qnachsKxhJw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD9tmW9E_3pq7qWHJsFNpvcFPTfDA",
+      "duration": 8353,
+      "durationLabel": "139:13",
+      "isShort": false,
+      "category": "ai",
       "tags": []
     },
     {
