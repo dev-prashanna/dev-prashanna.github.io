@@ -19,7 +19,7 @@ CHANNEL_ID = "UCVcQya6k-3ZSaH7wSZ9moCA"
 HANDLE = "@PrashannaDeveloper"
 CHANNEL_URL = f"https://www.youtube.com/{HANDLE}"
 FEED_URL = f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"
-MAX_VIDEOS = 15
+UPLOADS_PLAYLIST_ID = "UU" + CHANNEL_ID[2:]
 UA = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
@@ -95,6 +95,49 @@ def fetch_feed():
     raise RuntimeError(f"could not fetch feed: {last_error}")
 
 
+def fetch_uploads_playlist():
+    """Read every public upload from YouTube's uploads playlist."""
+    try:
+        import yt_dlp
+    except ImportError as exc:
+        raise RuntimeError("yt-dlp is required to sync the complete uploads playlist") from exc
+
+    options = {
+        "extract_flat": "in_playlist",
+        "ignoreerrors": True,
+        "quiet": True,
+        "skip_download": True,
+    }
+    with yt_dlp.YoutubeDL(options) as ydl:
+        playlist = ydl.extract_info(
+            f"https://www.youtube.com/playlist?list={UPLOADS_PLAYLIST_ID}",
+            download=False,
+        )
+
+    videos = []
+    for entry in playlist.get("entries") or []:
+        if not entry or entry.get("availability") not in (None, "public"):
+            continue
+        # Scheduled streams are not playable uploads yet.
+        if entry.get("live_status") == "is_upcoming":
+            continue
+        video_id = entry.get("id")
+        if not video_id:
+            continue
+        thumbs = entry.get("thumbnails") or []
+        thumbnail = next((t.get("url") for t in reversed(thumbs) if t.get("url")), None)
+        videos.append({
+            "id": video_id,
+            "title": (entry.get("title") or "Untitled video").strip(),
+            "published": entry.get("upload_date") or "",
+            "thumbnail": thumbnail or f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg",
+            "duration": entry.get("duration"),
+        })
+    if not videos:
+        raise RuntimeError("YouTube returned an empty uploads playlist")
+    return videos
+
+
 def parse_feed(body):
     root = ET.fromstring(body)
     videos = []
@@ -111,7 +154,7 @@ def parse_feed(body):
             "thumbnail": thumb.get("url") if thumb is not None else f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg",
         })
     videos.sort(key=lambda v: v.get("published") or "", reverse=True)
-    return videos[:MAX_VIDEOS]
+    return videos
 
 
 def fetch_duration(video_id):
@@ -156,7 +199,7 @@ def build_video(raw):
     hashtags = re.findall(r"#(\w+)", raw["title"])
     title = re.sub(r"\s*#\w+", "", raw["title"]).strip().lstrip(": ").strip() or raw["title"]
 
-    duration = fetch_duration(video_id)
+    duration = raw.get("duration") or fetch_duration(video_id)
     short = is_short(video_id)
 
     published = raw.get("published") or ""
@@ -190,8 +233,15 @@ def main():
     if args[:1] == ["--input"] and len(args) > 1:
         offline = Path(args[1])
 
-    body = offline.read_bytes() if offline else fetch_feed()
-    videos = [build_video(raw) for raw in parse_feed(body)]
+    if offline:
+        raw_videos = parse_feed(offline.read_bytes())
+    else:
+        try:
+            raw_videos = fetch_uploads_playlist()
+        except Exception as exc:
+            print(f"full playlist sync failed, falling back to latest feed entries: {exc}", file=sys.stderr)
+            raw_videos = parse_feed(fetch_feed())
+    videos = [build_video(raw) for raw in raw_videos]
     payload = {
         "channel": {
             "id": CHANNEL_ID,

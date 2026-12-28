@@ -207,6 +207,10 @@ const PROJECTS_CACHE_MAX_AGE = 24 * 60 * 60 * 1000;
 const PROJECTS_PER_BATCH = 12;
 const HIDDEN_REPOS = new Set(['dev-prashanna.github.io', 'Personal-Website', 'dev-prashanna']);
 
+// Flagship work is curated as case studies in index.html and must not be
+// re-sorted into the activity-ordered feed below them.
+const FEATURED_REPOS = new Set(['CYPHEX', 'Guardrailer', 'Image-Segmentation-Naterida']);
+
 const LANG_COLORS = {
     'Python': '#3572A5',
     'JavaScript': '#f1e05a',
@@ -300,7 +304,7 @@ function repoTopics(repo) {
 
 function selectProjects(repos) {
     return repos
-        .filter(repo => repo && !repo.fork && !HIDDEN_REPOS.has(repo.name))
+        .filter(repo => repo && !repo.fork && !HIDDEN_REPOS.has(repo.name) && !FEATURED_REPOS.has(repo.name))
         .sort((a, b) => new Date(b.pushed_at || b.updated_at) - new Date(a.pushed_at || a.updated_at));
 }
 
@@ -503,6 +507,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initScrollAnimations();
     fetchGitHubData();
     initVideoFilters();
+    initVideoPreviews();
     fetchYouTubeVideos();
 });
 
@@ -563,6 +568,7 @@ function videoCardHTML(video, index) {
 
     return `
         <a class="video-card" href="${escapeHtml(href)}" target="_blank" rel="noopener"
+           data-video-id="${escapeHtml(video.id)}"
            data-category="${escapeHtml(video.category || 'ai')}" data-format="${short ? 'short' : 'video'}"
            data-aos="fade-up" data-aos-delay="${(index % 3) * 80}">
             <div class="video-thumb">
@@ -579,6 +585,57 @@ function videoCardHTML(video, index) {
         </a>`;
 }
 
+function initVideoPreviews() {
+    const gallery = document.getElementById('videos-gallery');
+    if (!gallery || gallery.dataset.previewsBound) return;
+    gallery.dataset.previewsBound = 'true';
+
+    let stopPreview = null;
+    const startPreview = (card) => {
+        if (stopPreview) stopPreview();
+        const id = card.dataset.videoId;
+        const thumb = card.querySelector('.video-thumb');
+        if (!id || !thumb || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        const frame = document.createElement('iframe');
+        frame.className = 'video-preview';
+        frame.title = `Preview: ${card.querySelector('h4')?.textContent || 'YouTube video'}`;
+        frame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&mute=1&controls=0&disablekb=1&playsinline=1&rel=0&start=0&end=6`;
+        frame.allow = 'autoplay; encrypted-media; picture-in-picture';
+        frame.tabIndex = -1;
+        thumb.append(frame);
+
+        let ended = false;
+        const finish = () => {
+            if (ended) return;
+            ended = true;
+            frame.remove();
+            card.classList.remove('is-previewing');
+            if (stopPreview === finish) stopPreview = null;
+        };
+        stopPreview = finish;
+        card.classList.add('is-previewing');
+        window.setTimeout(finish, 6200);
+    };
+
+    gallery.addEventListener('pointerover', (event) => {
+        const card = event.target.closest('.video-card');
+        if (card && !card.contains(event.relatedTarget)) startPreview(card);
+    });
+    gallery.addEventListener('pointerout', (event) => {
+        const card = event.target.closest('.video-card');
+        if (card && !card.contains(event.relatedTarget) && stopPreview) stopPreview();
+    });
+    gallery.addEventListener('focusin', (event) => {
+        const card = event.target.closest('.video-card');
+        if (card) startPreview(card);
+    });
+    gallery.addEventListener('focusout', (event) => {
+        const card = event.target.closest('.video-card');
+        if (card && !card.contains(event.relatedTarget) && stopPreview) stopPreview();
+    });
+}
+
 async function fetchYouTubeVideos() {
     try {
         const response = await fetch('assets/youtube.json', { cache: 'no-cache' });
@@ -589,8 +646,11 @@ async function fetchYouTubeVideos() {
         const gallery = document.getElementById('videos-gallery');
         if (!videos.length || !gallery) return;
 
+        const count = document.getElementById('videos-count');
+        if (count) count.textContent = String(videos.length);
         gallery.innerHTML = videos.map(videoCardHTML).join('');
         initVideoFilters();
+        initVideoPreviews();
         applyVideoFilter(activeVideoFilter);
         initScrollAnimations();
     } catch (error) {
