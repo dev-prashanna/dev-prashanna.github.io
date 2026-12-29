@@ -6,6 +6,7 @@
     <title>dev-prashanna // Physical AI Researcher</title>
     <meta name="description" content="Prashanna Tiwari - Physical AI researcher from Nepal building safe embodied systems: agricultural robotics (NATERIDA), prompt-injection defenses (Guardrailer), and embedded wireless security firmware (CYPHEX).">
     <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
@@ -43,15 +44,15 @@
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#hero" class="nav-logo">
-                <span class="logo-prefix">root@</span>prashanna<span class="logo-cursor">_</span>
+                Prashanna Tiwari
             </a>
             <div class="nav-links" id="nav-links">
-                <a href="#videos" class="nav-link"><span class="nav-index">01</span>videos</a>
+                    <a href="#videos" class="nav-link"><span class="nav-index">01</span>videos</a>
                 <a href="#about" class="nav-link"><span class="nav-index">02</span>about</a>
-                <a href="#skills" class="nav-link"><span class="nav-index">03</span>skills</a>
+                <a href="#skills" class="nav-link"><span class="nav-index">03</span>expertise</a>
                 <a href="#projects" class="nav-link"><span class="nav-index">04</span>projects</a>
-                <a href="#achievements" class="nav-link"><span class="nav-index">05</span>achievements</a>
-                <a href="#research" class="nav-link"><span class="nav-index">06</span>research</a>
+                <a href="#achievements" class="nav-link"><span class="nav-index">05</span>awards</a>
+                <a href="#papers" class="nav-link"><span class="nav-index">06</span>papers</a>
                 <a href="#contact" class="nav-link"><span class="nav-index">07</span>contact</a>
             </div>
             <div class="nav-status">
@@ -64,11 +65,106 @@
         </div>
     </nav>
 
+    <section id="hero" class="hero">
+        <div class="hero-grid-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-terminal-line animate-fade-in">
+                    <span class="terminal-prefix">$</span>
+                    <span class="terminal-command">HELLO, I'M</span>
+                </div>
+                <h1 class="hero-name animate-slide-up">
+                    <span class="name-line">PRASHANNA</span>
+                    <span class="name-line accent">TIWARI</span>
+                </h1>
+                <div class="hero-role animate-slide-up">
+                    <span class="role-bracket">&lt;</span>
+                    <span class="typing-text" id="typing-text"></span>
+                    <span class="typing-cursor">_</span>
+                    <span class="role-bracket">/&gt;</span>
+                </div>
+                <p class="hero-description animate-fade-in">
+                    <span class="desc-prefix">//</span> Physical AI researcher working to make <span class="highlight">physical AI</span>
+                    safe for both <span class="highlight">humans</span> and <span class="highlight">cyberspace</span>.
+                    Building autonomous robots, the perception stacks they depend on, and the security tooling that hardens
+                    their <span class="highlight">sensors</span>, <span class="highlight">instructions</span>, and <span class="highlight">communication channels</span>.
+                </p>
+                <div class="hero-cta animate-fade-in">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-terminal"></i>
+                        <span>Explore projects</span>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-link"></i>
+                        <span>Get in touch</span>
+                    </a>
+                </div>
+                <div class="hero-stats animate-fade-in">
+                    <div class="stat">
+                        <span class="stat-number" id="stat-repos" data-target="0">0</span>
+                        <span class="stat-label">repos</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" id="stat-stars" data-target="0">0</span>
+                        <span class="stat-label">stars</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" id="stat-forks" data-target="0">0</span>
+                        <span class="stat-label">forks</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" id="stat-followers" data-target="0">0</span>
+                        <span class="stat-label">followers</span>
+                    </div>
+                </div>
+                <div class="hero-languages animate-fade-in">
+                    <span class="lang-label">LANGUAGES:</span>
+                    <div class="lang-bar" id="lang-bar"></div>
+                </div>
+            </div>
+            <div class="hero-visual animate-fade-in">
+                <div class="hero-avatar">
+                    <div class="avatar-glitch" data-text="">
+                        <img src="assets/profile-hero.jpeg" alt="Prashanna Tiwari" class="avatar-img" id="avatar-img">
+                    </div>
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-ring ring-2"></div>
+                    <div class="avatar-ring ring-3"></div>
+                    <div class="avatar-scanline"></div>
+                </div>
+                <div class="floating-icons">
+                    <div class="float-icon" style="--delay: 0s; --x: -70px; --y: -90px;">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="float-icon" style="--delay: 0.7s; --x: 90px; --y: -70px;">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <div class="float-icon" style="--delay: 1.4s; --x: -90px; --y: 70px;">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="float-icon" style="--delay: 2.1s; --x: 80px; --y: 90px;">
+                        <i class="fab fa-linux"></i>
+                    </div>
+                    <div class="float-icon" style="--delay: 2.8s; --x: 0px; --y: -110px;">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span class="scroll-text">SCROLL</span>
+        </div>
+    </section>
+
     <section id="videos" class="section videos">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">// 01</span>
-                <h2 class="section-title">youtube_videos<span class="section-bracket">()</span></h2>
+                <h2 class="section-title">Videos</h2>
                 <div class="section-line"></div>
             </div>
 
@@ -159,106 +255,12 @@
         </div>
     </section>
 
-    <section id="hero" class="hero">
-        <div class="hero-grid-overlay"></div>
-        <div class="hero-content">
-            <div class="hero-text">
-                <div class="hero-terminal-line animate-fade-in">
-                    <span class="terminal-prefix">$</span>
-                    <span class="terminal-command">whoami</span>
-                </div>
-                <h1 class="hero-name animate-slide-up">
-                    <span class="name-line"><span class="name-bracket">[</span>PRASHANNA<span class="name-bracket">]</span></span>
-                    <span class="name-line accent">TIWARI</span>
-                </h1>
-                <div class="hero-role animate-slide-up">
-                    <span class="role-bracket">&lt;</span>
-                    <span class="typing-text" id="typing-text"></span>
-                    <span class="typing-cursor">_</span>
-                    <span class="role-bracket">/&gt;</span>
-                </div>
-                <p class="hero-description animate-fade-in">
-                    <span class="desc-prefix">//</span> Physical AI researcher working to make <span class="highlight">physical AI</span>
-                    safe for both <span class="highlight">humans</span> and <span class="highlight">cyberspace</span>.
-                    Building autonomous robots, the perception stacks they depend on, and the security tooling that hardens
-                    their <span class="highlight">sensors</span>, <span class="highlight">instructions</span>, and <span class="highlight">communication channels</span>.
-                </p>
-                <div class="hero-cta animate-fade-in">
-                    <a href="#projects" class="btn btn-primary">
-                        <i class="fas fa-terminal"></i>
-                        <span>view_work()</span>
-                    </a>
-                    <a href="#contact" class="btn btn-secondary">
-                        <i class="fas fa-link"></i>
-                        <span>establish_connection()</span>
-                    </a>
-                </div>
-                <div class="hero-stats animate-fade-in">
-                    <div class="stat">
-                        <span class="stat-number" id="stat-repos" data-target="0">0</span>
-                        <span class="stat-label">repos</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat">
-                        <span class="stat-number" id="stat-stars" data-target="0">0</span>
-                        <span class="stat-label">stars</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat">
-                        <span class="stat-number" id="stat-forks" data-target="0">0</span>
-                        <span class="stat-label">forks</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat">
-                        <span class="stat-number" id="stat-followers" data-target="0">0</span>
-                        <span class="stat-label">followers</span>
-                    </div>
-                </div>
-                <div class="hero-languages animate-fade-in">
-                    <span class="lang-label">LANGUAGES:</span>
-                    <div class="lang-bar" id="lang-bar"></div>
-                </div>
-            </div>
-            <div class="hero-visual animate-fade-in">
-                <div class="hero-avatar">
-                    <div class="avatar-glitch" data-text="">
-                        <img src="loala.jpg" alt="Prashanna Tiwari" class="avatar-img" id="avatar-img">
-                    </div>
-                    <div class="avatar-ring"></div>
-                    <div class="avatar-ring ring-2"></div>
-                    <div class="avatar-ring ring-3"></div>
-                    <div class="avatar-scanline"></div>
-                </div>
-                <div class="floating-icons">
-                    <div class="float-icon" style="--delay: 0s; --x: -70px; --y: -90px;">
-                        <i class="fab fa-python"></i>
-                    </div>
-                    <div class="float-icon" style="--delay: 0.7s; --x: 90px; --y: -70px;">
-                        <i class="fas fa-shield-halved"></i>
-                    </div>
-                    <div class="float-icon" style="--delay: 1.4s; --x: -90px; --y: 70px;">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <div class="float-icon" style="--delay: 2.1s; --x: 80px; --y: 90px;">
-                        <i class="fab fa-linux"></i>
-                    </div>
-                    <div class="float-icon" style="--delay: 2.8s; --x: 0px; --y: -110px;">
-                        <i class="fas fa-robot"></i>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="scroll-line"></div>
-            <span class="scroll-text">SCROLL</span>
-        </div>
-    </section>
 
     <section id="about" class="section about">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">// 02</span>
-                <h2 class="section-title">about_me<span class="section-bracket">()</span></h2>
+                <h2 class="section-title">About</h2>
                 <div class="section-line"></div>
             </div>
             <div class="about-content">
@@ -337,7 +339,7 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">// 03</span>
-                <h2 class="section-title">tech_stack<span class="section-bracket">()</span></h2>
+                <h2 class="section-title">Expertise</h2>
                 <div class="section-line"></div>
             </div>
             <div class="skills-grid">
@@ -406,7 +408,7 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">// 04</span>
-                <h2 class="section-title">projects<span class="section-bracket">()</span></h2>
+                <h2 class="section-title">Selected projects</h2>
                 <div class="section-line"></div>
                 <span class="projects-sync" id="projects-sync">// syncing repositories from github...</span>
             </div>
@@ -642,7 +644,7 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">// 05</span>
-                <h2 class="section-title">achievements<span class="section-bracket">()</span></h2>
+                <h2 class="section-title">Awards</h2>
                 <div class="section-line"></div>
             </div>
 
@@ -788,11 +790,41 @@
 
 
 
+    <section id="papers" class="section papers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">06 / SELECTED WORK</span>
+                <h2 class="section-title">Research papers</h2>
+                <p class="section-subtitle">Preprints and independent research by Prashanna Tiwari.</p>
+            </div>
+            <div class="papers-grid">
+                <article class="paper-card" data-aos="fade-up">
+                    <div class="paper-meta"><span>August 27, 2026</span><span>CC BY 4.0</span></div>
+                    <h3>Lightweight Prompt Injection Detection: From Centroid-Based Embedding Classification to a Hybrid Guardrail</h3>
+                    <p class="paper-type">Preprint · Independent research</p>
+                    <p class="paper-author">Prashanna Tiwari</p>
+                    <p class="paper-description">A lightweight approach to prompt-injection detection, moving from centroid-based embedding classification toward a hybrid guardrail.</p>
+                    <div class="paper-tags"><span>prompt injection</span><span>LLM security</span><span>guardrails</span><span>embeddings</span><span>classification</span></div>
+                    <div class="paper-links"><a class="paper-pdf" href="assets/papers/guardrailer-paper.pdf" target="_blank" rel="noopener">PDF · 1.4 MB</a><a href="https://github.com/dev-prashanna/Guardrailer" target="_blank" rel="noopener">CODE ↗</a></div>
+                </article>
+                <article class="paper-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="paper-meta"><span>July 2026</span><span>MIT</span></div>
+                    <h3>Semantic Segmentation for Autonomous Agricultural Robots: A U-Net Approach with Auto-Generated Labels</h3>
+                    <p class="paper-type">Preprint · Independent research</p>
+                    <p class="paper-author">Prashanna Tiwari</p>
+                    <p class="paper-description">A semantic segmentation pipeline for autonomous navigation in agricultural environments, using auto-generated labels for a NATERIDA-inspired exploration robot.</p>
+                    <div class="paper-tags"><span>semantic segmentation</span><span>U-Net</span><span>GroundingDINO</span><span>Segment Anything</span><span>agricultural robotics</span><span>Webots</span></div>
+                    <div class="paper-links"><a class="paper-pdf" href="assets/papers/naterida-segmentation-paper.pdf" target="_blank" rel="noopener">PDF · 2.3 MB</a><a href="https://github.com/dev-prashanna/Image-Segmentation-Naterida" target="_blank" rel="noopener">CODE ↗</a></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
     <section id="research" class="section research">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">// 06</span>
-                <h2 class="section-title">research_findings<span class="section-bracket">()</span></h2>
+                <span class="section-tag">07 / RESEARCH</span>
+                <h2 class="section-title">Research interests</h2>
                 <div class="section-line"></div>
             </div>
             <div class="research-grid">
@@ -894,7 +926,7 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">// 07</span>
-                <h2 class="section-title">contact<span class="section-bracket">()</span></h2>
+                <h2 class="section-title">Get in touch</h2>
                 <div class="section-line"></div>
             </div>
             <div class="contact-content">
