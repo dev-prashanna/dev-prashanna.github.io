@@ -1,0 +1,9 @@
+[
+  {"name":"JERRY-V4","description":"A physical interface for frontier AI models.","language":"Python","stargazers_count":1,"forks_count":0,"html_url":"https://github.com/dev-prashanna/JERRY-V4","default_branch":"main"},
+  {"name":"CYPHEX","description":"A CLI-first ESP32 wireless security testing platform.","language":"C++","stargazers_count":1,"forks_count":0,"html_url":"https://github.com/dev-prashanna/CYPHEX","default_branch":"main"},
+  {"name":"PROMPT-GUARDRAILS","description":"Prompt injection and jailbreak detection framework with experimental results.","language":"Python","stargazers_count":0,"forks_count":0,"html_url":"https://github.com/dev-prashanna/PROMPT-GUARDRAILS","default_branch":"main"},
+  {"name":"NEURAQUIRE","description":"A RAG-powered research assistant for academic paper analysis.","language":"Python","stargazers_count":0,"forks_count":0,"html_url":"https://github.com/dev-prashanna/NEURAQUIRE","default_branch":"main"},
+  {"name":"Spatial_Preception","description":"Robotics and AI research in deep learning, perception, and control.","language":"Jupyter Notebook","stargazers_count":1,"forks_count":0,"html_url":"https://github.com/dev-prashanna/Spatial_Preception","default_branch":"main"},
+  {"name":"Project_BALANCE","description":"An edge AI self-balancing differential-drive robot.","language":"C++","stargazers_count":0,"forks_count":0,"html_url":"https://github.com/dev-prashanna/Project_BALANCE","default_branch":"main"},
+  {"name":"NATERIDA","description":"An intelligent exploration architecture for autonomous robotics and environmental data collection.","language":"Python","stargazers_count":0,"forks_count":0,"html_url":"https://github.com/dev-prashanna/NATERIDA","default_branch":"main"}
+]
