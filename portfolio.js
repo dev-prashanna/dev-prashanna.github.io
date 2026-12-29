@@ -18,6 +18,28 @@ document.querySelector('#year').textContent = new Date().getFullYear();
 
 const safeText = (value, fallback = '') => typeof value === 'string' && value.trim() ? value.trim() : fallback;
 
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const revealObserver = 'IntersectionObserver' in window && !reducedMotion
+  ? new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' })
+  : null;
+
+document.documentElement.classList.add('motion-ready');
+function revealOnScroll(element, index = 0) {
+  element.classList.add('reveal');
+  element.style.setProperty('--reveal-delay', `${(index % 4) * 65}ms`);
+  if (revealObserver) revealObserver.observe(element);
+  else element.classList.add('is-visible');
+}
+
+document.querySelectorAll('.hero-copy,.hero-portrait,.section-heading,.stat,.achievement-card,.paper-card')
+  .forEach((element, index) => revealOnScroll(element, index));
+
 function renderVideos(videos) {
   const grid = document.querySelector('#video-grid');
   if (!grid) return;
@@ -56,6 +78,7 @@ function renderVideos(videos) {
     meta.textContent = video.isShort ? 'YouTube Short' : 'YouTube video';
     card.append(thumb, title, meta);
     grid.append(card);
+    revealOnScroll(card, grid.children.length - 1);
   });
 }
 
@@ -172,6 +195,7 @@ function renderRepos(repos) {
     const card = repoCard(repo, index, null);
     const image = card.querySelector('.repo-cover img');
     grid.append(card);
+    revealOnScroll(card, index);
     readmeCover(repo).then(cover => {
       if (cover && image.isConnected) image.src = cover;
     });

@@ -43,8 +43,12 @@ button { font: inherit; }
 .hero-role { margin: 24px 0 24px; color: #dedddb; font-size: 11px; font-weight: 700; letter-spacing: .08em; line-height: 1.65; }
 .mobile-break { display: none; }
 .social-links { display: flex; gap: 11px; }
-.social-links a { width: 37px; height: 37px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.045); border-radius: 50%; background: rgba(35,35,37,.84); color: #eee; font-size: 13px; transition: color .2s ease,background .2s ease,transform .2s ease; }
-.social-links a:hover { color: #fff; background: var(--orange); transform: translateY(-2px); }
+.social-links a { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.07); border-radius: 50%; background: rgba(35,35,37,.92); color: #f1f1f1; font-size: 16px; transition: color .2s ease,background .2s ease,transform .2s ease,border-color .2s ease; }
+.social-links a:nth-child(2) { color: #ff4b4b; background: rgba(255,45,45,.11); }
+.social-links a:nth-child(3) { color: #69aaff; background: rgba(10,102,194,.16); }
+.social-links a:nth-child(4) { color: #f36a9b; background: rgba(225,48,108,.13); }
+.social-links a:nth-child(5) { color: var(--orange-bright); background: rgba(232,93,26,.12); }
+.social-links a:hover { color: #fff; background: var(--orange); border-color: var(--orange); transform: translateY(-3px); }
 .hero-scroll { position: absolute; left: 0; bottom: 25px; display: flex; align-items: center; gap: 10px; color: #a4a2a0; font-size: 8px; font-weight: 700; letter-spacing: .12em; }
 .hero-scroll span { display: block; width: 30px; height: 1px; background: var(--orange); }
 
@@ -133,6 +137,12 @@ button { font: inherit; }
 .footer-inner p { margin: 0; }
 .footer-inner > a:not(.wordmark) { color: #bcbab8; }
 .footer-inner > span { color: #686765; }
+
+.motion-ready .reveal { opacity: 0; transform: translate3d(0,20px,0); transition: opacity .65s ease var(--reveal-delay,0ms),transform .65s cubic-bezier(.2,.75,.25,1) var(--reveal-delay,0ms); }
+.motion-ready .hero-copy.reveal { transform: translate3d(-18px,0,0); }
+.motion-ready .hero-portrait.reveal { transform: translate3d(18px,0,0) scale(1.015); }
+.motion-ready .reveal.is-visible { opacity: 1; transform: translate3d(0,0,0) scale(1); }
+.motion-ready .video-card.reveal,.motion-ready .repo-card.reveal { transition-duration: .55s; }
 
 @media (min-width: 1500px) { .hero h1 { font-size: 112px; } }
 @media (max-width: 900px) {
