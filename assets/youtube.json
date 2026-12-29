@@ -4,9 +4,24 @@
     "handle": "@PrashannaDeveloper",
     "url": "https://www.youtube.com/@PrashannaDeveloper"
   },
-  "updated": "2026-12-28T22:38:15+00:00",
-  "count": 31,
+  "updated": "2026-12-29T07:19:51+00:00",
+  "count": 32,
   "videos": [
+    {
+      "id": "tbUNkuQ70FU",
+      "title": "Just designed an entire flight computer from scratch. Looks like Iron Man is calling me, hold on.",
+      "description": "// uploaded recently",
+      "published": "",
+      "publishedLabel": "",
+      "url": "https://www.youtube.com/watch?v=tbUNkuQ70FU",
+      "shortUrl": "https://www.youtube.com/shorts/tbUNkuQ70FU",
+      "thumbnail": "https://i.ytimg.com/vi/tbUNkuQ70FU/hqdefault.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhaIFooWjAP&rs=AOn4CLB42Gm7pQnCHPERYj8v37plKNqgGQ",
+      "duration": 121,
+      "durationLabel": "2:01",
+      "isShort": false,
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "cpynbTA7-tw",
       "title": "Designing an Entire Drone PCB in One Sitting with no Agentic AI",
