@@ -77,7 +77,10 @@ const repoApi = 'https://api.github.com/repos/dev-prashanna';
 async function readmeCover(repo) {
   const branch = repo.default_branch || 'main';
   try {
-    const response = await fetch(`https://raw.githubusercontent.com/dev-prashanna/${encodeURIComponent(repo.name)}/${encodeURIComponent(branch)}/README.md`);
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 4000);
+    const response = await fetch(`https://raw.githubusercontent.com/dev-prashanna/${encodeURIComponent(repo.name)}/${encodeURIComponent(branch)}/README.md`, { signal: controller.signal });
+    clearTimeout(timeout);
     if (!response.ok) return null;
     const markdown = await response.text();
     const candidates = [];
@@ -142,7 +145,10 @@ function repoCard(repo, index, cover) {
 async function loadRepos() {
   const grid = document.querySelector('#repo-grid');
   try {
-    const response = await fetch('https://api.github.com/users/dev-prashanna/repos?per_page=100&sort=updated');
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 7000);
+    const response = await fetch('https://api.github.com/users/dev-prashanna/repos?per_page=100&sort=updated', { signal: controller.signal });
+    clearTimeout(timeout);
     if (!response.ok) throw new Error('GitHub API unavailable');
     const repos = await response.json();
     const byName = new Map(repos.map(repo => [repo.name.toLowerCase(), repo]));
@@ -159,11 +165,17 @@ async function loadRepos() {
   }
 }
 
-async function renderRepos(repos) {
+function renderRepos(repos) {
   const grid = document.querySelector('#repo-grid');
   grid.replaceChildren();
-  const cards = await Promise.all(repos.map(async (repo, index) => repoCard(repo, index, await readmeCover(repo))));
-  cards.forEach(card => grid.append(card));
+  repos.forEach((repo, index) => {
+    const card = repoCard(repo, index, null);
+    const image = card.querySelector('.repo-cover img');
+    grid.append(card);
+    readmeCover(repo).then(cover => {
+      if (cover && image.isConnected) image.src = cover;
+    });
+  });
 }
 
 loadVideos();
